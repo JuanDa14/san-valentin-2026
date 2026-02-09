@@ -9,7 +9,7 @@ const messages = [
 
   "Mi princesita hermosa, a tu lado todo se siente más ligero, más bonito y lleno de magia. Contigo cada día es una bendición. 💖",
 
-  "Mi amorchi precioso, me haces querer ser una mejor persona cada día. Tu amor me inspira a crecer y ser mi mejor versión. 🌟💗",
+  "Mi amorchi preciosa, me haces querer ser una mejor persona cada día. Tu amor me inspira a crecer y ser mi mejor versión. 🌟💗",
 
   "Mi corazón, amo cada abrazo tuyo, cada sonrisa que ilumina mi mundo y cada pequeño detalle que me regalas con tanto cariño. 🥰💝",
 
