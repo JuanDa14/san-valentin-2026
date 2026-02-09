@@ -21,7 +21,7 @@ const messages = [
 
   "Mi amorchi lindo, contigo aprendí que los pequeños momentos son los más importantes y que en cada detalle está tu amor. 💖",
 
-  "Mi corazón hermoso, eres mi paz en medio del caos, mi impulso para seguir adelante y la mejor decisión de mi vida. 💪💗",
+  "Mi corazón hermosa, eres mi paz en medio del caos, mi impulso para seguir adelante y la mejor decisión de mi vida. 💗",
 
   "Mi vida entera, quiero seguir creando recuerdos mágicos contigo, hoy, mañana y siempre. Te amo infinitamente. 💝♾️",
 
